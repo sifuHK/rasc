@@ -25,6 +25,8 @@ Expanded beyond scorecard development to address gaps in statistics and machine 
 ##  Please refer to version-specific Documents,Tutorials and Samples.
 
 All Versions  
+[2026.12.25](https://github.com/sifuHK/rasc/tree/main/2026.12.25)  
+[2026.12.8](https://github.com/sifuHK/rasc/tree/main/2026.12.8)  
 [2026.11.24](https://github.com/sifuHK/rasc/tree/main/2026.11.24)  
 [2026.4.2](https://github.com/sifuHK/rasc/tree/main/2026.4.2)  
 [2026.1.19](https://github.com/sifuHK/rasc/tree/main/2026.1.19)  
